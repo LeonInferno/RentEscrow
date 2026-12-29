@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://divhacks1-production.up.railway.app/figma/door-brand.png" alt="RentEscrow logo" width="160" />
+    <img src="https://rentescrow.vercel.app/figma/door-brand.png" alt="RentEscrow logo" width="160" />
 </p>
 
 # RentEscrow
@@ -7,7 +7,7 @@
 
 - Built at **Columbia DivHacks 2026**.
 - Helps tenants and landlords manage repair evidence, communication, and conditional settlement workflows.
-- **[Open RentEscrow](https://divhacks1-production.up.railway.app)**
+- **[Open RentEscrow](https://rentescrow.vercel.app)**
 
 ## The Problem
 
