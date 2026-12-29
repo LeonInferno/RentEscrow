@@ -1,3 +1,4 @@
+import { pathToFileURL } from "node:url";
 import { ObjectId } from "mongodb";
 import type { AuthUser } from "../src/lib/types";
 import { DEMO_PARTICIPANTS } from "../src/lib/seed";
@@ -115,4 +116,4 @@ async function main() {
   }
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) void main();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) void main();
